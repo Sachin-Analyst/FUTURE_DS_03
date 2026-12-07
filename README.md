@@ -32,6 +32,16 @@ This is my third analytics project, and it focuses on analyzing student feedback
 
 ---
 
+## Recommendations
+
+**What the data showed**
+- The instructor's subject knowledge got the highest average rating.
+- The lowest ratings were for the practical and support side, especially "Degree of difficulty of assignments" and support for doubts.
+
+**What to do next**
+1. **Revise assignments** to make them more manageable.
+2. **Increase instructor availability** for student questions.
+
 ## Installation 
 
 Installation of Google Colab is simple and doesn't require any prior setup or software installation from a website. As a cloud-based service, you only need a Google account and a web browser to access it.
@@ -87,3 +97,7 @@ The project includes several visualizations to present the findings.
 This project is licensed under the MIT License.
 
 ---
+
+## Last updated on December 7, 2026
+
+- Attached the recommendation and what to do next in clear.
